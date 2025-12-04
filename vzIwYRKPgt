@@ -1,0 +1,19 @@
+```python
+import random
+
+def generate_random_list(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+random_list = generate_random_list(10)
+print(random_list)
+
+max_num = max(random_list)
+min_num = min(random_list)
+print(f"Max number: {max_num}, Min number: {min_num}")
+
+average = sum(random_list) / len(random_list)
+print(f"Average: {average}")
+
+sorted_list = sorted(random_list)
+print(f"Sorted list: {sorted_list}")
+```
